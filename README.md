@@ -148,6 +148,12 @@ Formats and fields were checked against these documents:
 - RFC 6066, TLS Extensions (server_name): https://www.rfc-editor.org/rfc/rfc6066
 - RFC 7301, TLS ALPN: https://www.rfc-editor.org/rfc/rfc7301
 
+## Related projects
+
+- [eml-trace](https://github.com/chasebuilds/eml-trace): offline email header and authentication forensics
+- [dns-zone-lint](https://github.com/chasebuilds/dns-zone-lint): offline DNS zone and email-auth record linter
+- [win-evtx-lite](https://github.com/chasebuilds/win-evtx-lite): Windows event log triage from exported XML/JSON
+
 ## License
 
 MIT, copyright chasebuilds. See [LICENSE](LICENSE).
